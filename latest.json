@@ -1,6 +1,6 @@
 {
-  "version": "1.64",
-  "download_url": "https://github.com/swavywtf/dfy-vision-updates/releases/download/v1.64/DFY-VISION-Update.zip",
-  "sha256": "1db70fdc16b5fb13f5fcfde9deec9a545da6fdf412765327689461443f84a0b9",
+  "version": "1.65",
+  "download_url": "https://github.com/swavywtf/dfy-vision-updates/releases/download/v1.65/DFY-VISION-Update.zip",
+  "sha256": "fecf7716338d7d1c3b39703059b55adf160664cfb81c9d3ddb3b1e3e202c3e91",
   "release_notes": "DFY VISION update. See the customer update post for details."
 }
