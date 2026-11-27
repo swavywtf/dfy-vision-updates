@@ -1,6 +1,6 @@
 {
-  "version": "1.63",
-  "download_url": "https://github.com/swavywtf/dfy-vision-updates/releases/download/v1.63/DFY-VISION-Update.zip",
-  "sha256": "8c9c5546a3f2d4c0b27872fb54c854a127170f8a12db07bd09cb14c4d24536d8",
-  "release_notes": "DFY VISION v1.63 update. Right-side card text is now bold."
+  "version": "1.64",
+  "download_url": "https://github.com/swavywtf/dfy-vision-updates/releases/download/v1.64/DFY-VISION-Update.zip",
+  "sha256": "1db70fdc16b5fb13f5fcfde9deec9a545da6fdf412765327689461443f84a0b9",
+  "release_notes": "DFY VISION update. See the customer update post for details."
 }
