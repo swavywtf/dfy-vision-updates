@@ -1,6 +1,6 @@
 {
-  "version": "1.75",
-  "download_url": "https://github.com/swavywtf/dfy-vision-updates/releases/download/v1.75/DFY-VISION-Update.zip",
-  "sha256": "2e846beef00b38111918d9a3344f1ba2f3635522c3709514f751bbdd88acfc9a",
-  "release_notes": "DFY VISION update. See the customer update post for details."
+  "version": "1.76",
+  "download_url": "https://github.com/swavywtf/dfy-vision-updates/releases/download/v1.76/DFY-VISION-Update.zip",
+  "sha256": "de470f9e0b77afea6a317571be73c42eb93b64dd71d9996f28cb10a200167e8d",
+  "release_notes": "Remote Play HidHide fix: DFY now hides the selected physical controller from Chiaki-ng during a session, keeps the virtual Xbox 360 controller available, and restores the previous cloaking state when stopped."
 }
