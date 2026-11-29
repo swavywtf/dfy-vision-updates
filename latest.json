@@ -2,5 +2,5 @@
   "version": "1.84",
   "download_url": "https://github.com/swavywtf/dfy-vision-updates/releases/download/v1.84/DFY-VISION-Update.zip",
   "sha256": "f4c8d6bf51bc693416dad86289e5dd18aac8d1c153aed38d466b216e87e7e0c9",
-  "release_notes": "Xbox Remote Play background controller input and updated controller handling. Owner-tested: PS4 Remote Play, Xbox Remote Play, Xbox with Titan, and PlayStation with Titan."
+  "release_notes": "Added: Xbox Remote Play through the Xbox app, with Windows GameInput background controller input so DFY can keep reading the controller when its window is in the background. Fixed and improved: Remote Play controller handling; HidHide-based sessions manage physical and virtual controller visibility and restore the previous cloaking state when stopped. Owner-tested setups: PS4 Remote Play, Xbox Remote Play, Xbox with Titan, and PlayStation with Titan. DualSense Edge-specific mapping changes are not included."
 }
