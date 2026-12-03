@@ -1,6 +1,6 @@
 {
-  "version": "1.98",
-  "download_url": "https://github.com/swavywtf/dfy-vision-updates/releases/download/v1.98/DFY-VISION-Update.zip",
-  "sha256": "ed49f1e4d1b313dd477b2aec007c9d1f6c6165c8212336fa3b582ea442e406ba",
-  "release_notes": "Remote Play update: keeps the Chiaki session open and forwards the PS button."
+  "version": "1.99",
+  "download_url": "https://github.com/swavywtf/dfy-vision-updates/releases/download/v1.99/DFY-VISION-Update.zip",
+  "sha256": "0d7989074142a448cff81756e6a79b07f883d3d9cc384ccba79de6e99a321298",
+  "release_notes": "Renamed the profile buttons to Secret 26 OG and Secret 26 New. Macro behavior is unchanged."
 }
