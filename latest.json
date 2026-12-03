@@ -1,6 +1,6 @@
 {
-  "version": "1.99",
-  "download_url": "https://github.com/swavywtf/dfy-vision-updates/releases/download/v1.99/DFY-VISION-Update.zip",
-  "sha256": "0d7989074142a448cff81756e6a79b07f883d3d9cc384ccba79de6e99a321298",
-  "release_notes": "Renamed the profile buttons to Secret 26 OG and Secret 26 New. Macro behavior is unchanged."
+  "version": "2.0",
+  "download_url": "https://github.com/swavywtf/dfy-vision-updates/releases/download/v2.0/DFY-VISION-Update.zip",
+  "sha256": "c8d9c42295d8aa4144a3b7b8b45760c7445ac427caf9721827f3210fadf64b22",
+  "release_notes": "Removed the offline-only sync lab from the client app. Secret 26 OG and Secret 26 New remain; macro behavior is unchanged."
 }
