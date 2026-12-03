@@ -1,6 +1,6 @@
 {
-  "version": "2.0",
-  "download_url": "https://github.com/swavywtf/dfy-vision-updates/releases/download/v2.0/DFY-VISION-Update.zip",
-  "sha256": "c8d9c42295d8aa4144a3b7b8b45760c7445ac427caf9721827f3210fadf64b22",
-  "release_notes": "Removed the offline-only sync lab from the client app. Secret 26 OG and Secret 26 New remain; macro behavior is unchanged."
+  "version": "2.2",
+  "download_url": "https://github.com/swavywtf/dfy-vision-updates/releases/download/v2.2/DFY-VISION-Update.zip",
+  "sha256": "fe4050c3fb4adbd4eb0bffcd10b399dc23819eff732c5f04d8a03d7fc64ae0cc",
+  "release_notes": "Fixed feature switches appearing enabled while the script is stopped. Saved feature selections restore when a script starts. Clarified feature labels and info tips, and added the optional down-stick fade direction for Square/Both input while RT/R2 is held."
 }
