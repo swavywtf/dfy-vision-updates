@@ -1,6 +1,6 @@
 {
-  "version": "2.2",
-  "download_url": "https://github.com/swavywtf/dfy-vision-updates/releases/download/v2.2/DFY-VISION-Update.zip",
-  "sha256": "fe4050c3fb4adbd4eb0bffcd10b399dc23819eff732c5f04d8a03d7fc64ae0cc",
-  "release_notes": "Fixed feature switches appearing enabled while the script is stopped. Saved feature selections restore when a script starts. Clarified feature labels and info tips, and added the optional down-stick fade direction for Square/Both input while RT/R2 is held."
+  "version": "2.4",
+  "download_url": "https://github.com/swavywtf/dfy-vision-updates/releases/download/client-v2.4/DFY-VISION-Update.zip",
+  "sha256": "ec6a39132d5b74ce8248aa34edfd6134f3150da622aafb6132a3e0398e0d29e5",
+  "release_notes": "Narrower navigation for Network, DFY V1, and DFY V2 to give the capture preview more room. Improved Elgato preview and fullscreen framing by trimming detected black bars. Retains the current v46 script package."
 }
